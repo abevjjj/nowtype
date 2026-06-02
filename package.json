@@ -1,0 +1,21 @@
+{
+  "name": "nowtype",
+  "version": "1.0.0",
+  "description": "A lightweight realtime text sync board over WebSocket",
+  "main": "server-input.js",
+  "scripts": {
+    "start": "node server-input.js",
+    "test": "node -e \"console.log('No tests defined')\""
+  },
+  "keywords": [
+    "websocket",
+    "realtime",
+    "collaboration",
+    "text-editor"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ws": "^8.20.1"
+  }
+}
